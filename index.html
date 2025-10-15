@@ -1,0 +1,453 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GO CAR</title>
+
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+
+    nav {
+      display: flex;
+      gap:15px;
+      background-color: navy;
+      color: rgb(211, 107, 211);
+      padding: 20px;
+      font-size: 150%;
+      font-weight: bold;
+      align-items: center;
+    }
+
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+
+    nav a:hover,
+    nav a.active {
+      background-color: rgb(55, 6, 252);
+    }
+
+
+    section {
+      display: none;
+      padding: 20px;
+      
+    }
+
+
+
+    section.active {
+      display: block;
+    }
+
+
+
+
+    .two {
+      position: absolute;
+      left: 65%;
+      top: 20%;
+      color: white;
+    }
+
+    .text {
+      font-size: 1.2cm;
+      transform: translate(-10%, -50%);
+      border-radius: 10px;
+    }
+
+    .tree {
+      color: rgb(55, 6, 252);
+      font-size: 1.5cm;
+      transform: translate(-10%, -28%);
+    }
+
+    .four {
+      color: whitesmoke;
+    }
+
+    .e1 {
+      background-color: navy;
+      padding: 20px;
+      color: white;
+      font-size: medium;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .car-buttons {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .car-buttons button {
+      background: #1e2a5a;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .car-buttons button:hover,
+    .car-buttons button.active {
+      background: #4caf50;
+    }
+
+    .car-description {
+      background: rgb(20, 20, 20);
+      margin: 0 auto;
+      width: 100%;
+      padding: 20px;
+      border-radius: 10px;
+      display:none;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      text-align: center;
+    }
+    .car-description.active.tit{
+      display: inline;
+    }
+
+
+    .car-description.active {
+      display: flex;
+      color: white;
+    }
+
+
+    .car-description div {
+      width: 400px;
+      background-color: rgba(240, 248, 255, 0.214);
+      border-radius: 10px;
+      padding: 20px;
+      margin: 20px;
+      color: white;
+    }
+
+    .car-description div button {
+      background: #1e2a5a;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .car-description div button:hover {
+      background: #4caf50;
+    }
+    .ser{
+      background-color: black;
+      padding: 10px;
+      color: white;
+
+    }
+    
+    .ser1{
+      background-color: black;
+      padding: 10px;
+      color: white;
+
+    }
+    .cont.cont2{
+      background-color: rgba(240, 248, 255, 0.271);
+      width: 400px;
+      padding: 20px;
+       color: white;
+       display: flex;
+       flex-wrap: wrap;
+    }
+  </style>
+</head>
+
+<body>
+
+
+  <nav>
+    GO CAR
+    <a onclick="show('home')" class="active">Home</a>
+    <a onclick="show('about')">About Us</a>
+    <a onclick="show('list')">Car List</a>
+    <a onclick="show('services')">Services</a>
+    <a onclick="show('contact')">Contact Us</a>
+  </nav>
+
+
+
+  
+  <section id="home" class="active">
+    <div class="container" style="position: relative;">
+      <img src="Screenshot 2025-10-11 215150.png" height="600px" width="100%" />
+      <div class="two">
+        <div class="text">Find, Book & Rent a Car</div>
+        <div class="tree">Easily</div>
+        <div class="four">
+          <p>
+            Get a car wherever you need it with <br />
+            your iOS and Android device
+          </p>
+        </div>
+      </div>
+      Hr
+    </div>
+
+    <div class="e1">
+      <img src="Screenshot 2025-10-12 023102.png" height="40px" width="80px" />
+      <span>Sri Lanka</span>
+    </div>
+  </section>
+
+  
+  <section id="about">
+    <h1>About Us</h1>
+    <p>We provide top-quality rental cars with the best service and affordable rates.</p>
+  </section>
+
+
+
+
+
+
+
+
+  
+  <section id="list">
+    <h1><center>Our Car Collection</center></h1>
+
+
+
+
+    <div class="car-buttons">
+      <button onclick="showCar('suv')" id="btn-suv">SUV</button>
+      <button onclick="showCar('luxury')" id="btn-luxury">Luxury</button>
+      <button onclick="showCar('sedan')" id="btn-sedan">Sedan</button>
+    </div>
+
+
+
+
+    <div id="suv" class="car-description active">
+         
+
+
+
+      <div>
+        <img src="su3.jpg" height="300px" width="100%" />
+        <p>Powerful SUVs with space and style for every adventure.</p>
+        <button>Book Now</button>
+      </div>
+
+
+
+      <div>
+        <img src="su6.jpg" height="300px" width="100%" />
+        <p>Comfortable and durable SUVs for your next trip.</p>
+        <button>Book Now</button>
+      </div>
+
+
+      <div>
+        <img src="su7.jpg" height="300px" width="100%" />
+        <p>Experience smooth drives and performance with our SUV lineup.</p>
+        <button>Book Now</button>
+      </div>
+
+      <div>
+        <img src="suv4.jpg" height="300px" width="100%" />
+        <p>Experience smooth drives and performance with our SUV lineup.</p>
+        <button>Book Now</button>
+      </div>
+
+
+     <div>
+        <img src="suv5.jpg" height="300px" width="100%" />
+        <p>Comfortable and durable SUVs for your next trip.</p>
+        <button>Book Now</button>
+      </div>
+
+
+      <div>
+        <img src="suv6.jpg" height="300px" width="100%" />
+        <p>Experience smooth drives and performance with our SUV lineup.</p>
+        <button>Book Now</button>
+      </div>
+
+      <div>
+        <img src="suv7.jpg" height="300px" width="100%" />
+        <p>Experience smooth drives and performance with our SUV lineup.</p>
+        <button>Book Now</button>
+      </div>
+
+      <div>
+        <img src="suv8.jpg" height="300px" width="100%" />
+        <p>Experience smooth drives and performance with our SUV lineup.</p>
+        <button>Book Now</button>
+      </div>
+
+      <div>
+        <img src="suv9.jpg" height="300px" width="100%" />
+        <p>Experience smooth drives and performance with our SUV lineup.</p>
+        <button>Book Now</button>
+      </div>
+
+
+
+
+    </div>
+
+    <div id="luxury" class="car-description">
+      
+      
+
+
+      <div>
+        <img src="lux1.jpg" height="300px" width="100%" />
+        <p>Premium luxury cars designed for comfort and elegance.</p>
+        <button>Book Now</button>
+      </div>
+
+
+      <div>
+        <img src="lux2.jpg" height="300px" width="100%" />
+        <p>Experience prestige and performance like never before.</p>
+        <button>Book Now</button>
+      </div>
+
+      <div>
+        <img src="lux3.jpg" height="300px" width="100%" />
+        <p>Experience prestige and performance like never before.</p>
+        <button>Book Now</button>
+      </div>
+
+      <div>
+        <img src="lu7.jpg" height="300px" width="100%" />
+        <p>Experience prestige and performance like never before.</p>
+        <button>Book Now</button>
+      </div>
+
+      <div>
+        <img src="lu8.jpg" height="300px" width="100%" />
+        <p>Experience prestige and performance like never before.</p>
+        <button>Book Now</button>
+      </div>
+
+      <div>
+        <img src="lu9.jpg" height="300px" width="100%" />
+        <p>Experience prestige and performance like never before.</p>
+        <button>Book Now</button>
+      </div>
+
+      <div>
+        <img src="lux4.jpg" height="300px" width="100%" />
+        <p>Experience prestige and performance like never before.</p>
+        <button>Book Now</button>
+      </div>
+
+      <div>
+        <img src="lu5.jpg" height="300px" width="100%" />
+        <p>Experience prestige and performance like never before.</p>
+        <button>Book Now</button>
+      </div>
+
+      <div>
+        <img src="lu6.jpg" height="300px" width="100%" />
+        <p>Experience prestige and performance like never before.</p>
+        <button>Book Now</button>
+      </div>
+
+
+    </div>
+
+    <div id="sedan" class="car-description">
+      
+      <div>
+        <img src="sed1.jpg" height="300px" width="100%" />
+        <p>Efficient, stylish, and comfortable sedans for city driving.</p>
+        <button>Book Now</button>
+      </div>
+
+      <div>
+        <img src="sed2.jpg" height="300px" width="100%" />
+        <p>Efficient, stylish, and comfortable sedans for city driving1.</p>
+        <button>Book Now</button>
+      </div>
+
+      <div>
+        <img src="sed3.jpg" height="300px" width="100%" />
+        <p>Efficient, stylish, and comfortable sedans for city driving2.</p>
+        <button>Book Now</button>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="services">
+    <div class="ser">
+    <h1><center>Our Services</center></h1>
+    <p><center>We provide top-class car rental services to make your journey comfortable, luxurious, and memorable.<br> Choose from our wide range of premium vehicles and enjoy world-class hospitality on the road.</center></p>
+  </div>
+ <div class="cont">
+  <div id="cont2">
+    <h1>Luxury Car Rentals</h1>
+    <p>
+    Rent high-end vehicles like Mercedes-Maybach, Ferrari, and Lucid Air for business trips, events, or personal drives.</p>
+     <button>BOOK NOW</button>
+  </div>
+ </div>
+
+  <div class="ser1">
+    <p><center>© 2025 Royal Drive Car Rentals | All Rights Reserved </center></p>
+  </div>
+  </section>
+
+  
+  <section id="contact">
+    <h1>Contact Us</h1>
+    <p>Reach us at +94 713 131 131 or via WhatsApp.</p>
+  </section>
+
+  <script>
+    
+    function show(sectionId) {
+      document.querySelectorAll("section").forEach((sec) => sec.classList.remove("active"));
+      document.getElementById(sectionId).classList.add("active");
+
+     
+      document.querySelectorAll("nav a").forEach((a) => a.classList.remove("active"));
+      event.target.classList.add("active");
+    }
+
+    
+    function showCar(carType) {
+      document.querySelectorAll(".car-description").forEach((car) => car.classList.remove("active"));
+      document.getElementById(carType).classList.add("active");
+
+      document.querySelectorAll(".car-buttons button").forEach((btn) => btn.classList.remove("active"));
+      document.getElementById("btn-" + carType).classList.add("active");
+    }
+  </script>
+</body>
+</html>
+
